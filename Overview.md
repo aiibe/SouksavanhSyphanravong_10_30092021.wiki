@@ -1,4 +1,4 @@
-# Wiki de Learn@Home
+# Learn@Home
 
 ### Page de connexion et inscription
 
