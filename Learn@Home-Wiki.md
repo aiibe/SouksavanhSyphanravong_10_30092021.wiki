@@ -2,9 +2,14 @@
 
 Learn@Home met en relation des enfants en difficulté scolaire avec des tuteurs bénévoles. Leur objectif principal est de permettre à tout élève d’avoir accès à un soutien scolaire à distance.
 
-### Cahier de charges
+### Analyse des besoins du client
 
+Suite à la réunion,
 
+### Tech stack
+
+Firebase (backend)
+SvelteKit ou NextJS (frontend)
 
 ### Page de connexion et inscription
 
