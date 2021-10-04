@@ -4,7 +4,8 @@ Learn@Home met en relation des enfants en difficulté scolaire avec des tuteurs 
 
 ### Analyse des besoins du client
 
-Suite à la réunion,
+Suite à la réunion avec notre client, j'ai pu déduire ceci :
+* Le web app devrait avoir une page pour chacune de ces 5 fonctionnalités Connexi
 
 ### Tech stack
 
